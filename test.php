@@ -1,4 +1,6 @@
 <?php
+
+
 include("db.php");
 
 if($conn){
@@ -6,4 +8,6 @@ if($conn){
 } else {
     echo "Connection failed!";
 }
+
+
 ?>
