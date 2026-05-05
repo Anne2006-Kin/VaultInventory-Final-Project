@@ -132,7 +132,8 @@ $result = $conn->query($query);
     onclick="return confirm('Are you sure?')">Delete</a>
 </td>
 </tr>
-<?php } ?>
+<?php }
+ ?>
 
 </table>
 
